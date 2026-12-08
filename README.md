@@ -10,7 +10,8 @@
 ## 🌟 My interests
 
 When I'm not coding, my interests are:
-- playing trumpet 🎺 
+- playing trumpet 🎺
+- playing video games 🎮
 - studying Japanese ㊗️
 
 ## 🛠️ What I build with
